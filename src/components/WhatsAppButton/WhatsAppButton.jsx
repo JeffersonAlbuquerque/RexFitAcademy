@@ -1,0 +1,2 @@
+import {MessageCircle} from 'lucide-react';import {whatsapp} from '../../data/gym';import s from './WhatsAppButton.module.scss';
+export default function WhatsAppButton(){return <a className={s.float} href={whatsapp()} target="_blank" rel="noreferrer" aria-label="Conversar com a RexFit no WhatsApp"><MessageCircle size={27}/></a>}

@@ -1,0 +1,2 @@
+import s from './Logo.module.scss';
+export default function Logo(){return <a href="#inicio" className={s.logo} aria-label="RexFit Academia - início"><span>Re<i>X</i>Fit</span><small>ACADEMIA</small></a>}
